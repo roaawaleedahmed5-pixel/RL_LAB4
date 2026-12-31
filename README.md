@@ -4,6 +4,8 @@ Roaa Waleed Ahmed · Student ID **2300124**
 
 Ain Shams University · Selected Topics in Robotics & AI · Fall 2026
 
+Student report by Roaa Waleed Ahmed. [PDF](Lab_4_Report_Roaa_Waleed_Ahmed.pdf) · [Editable Word document](Lab_4_Report_Roaa_Waleed_Ahmed.docx)
+
 | Personal parameter | Value |
 |---|---:|
 | Tens digit, a | 2 |
